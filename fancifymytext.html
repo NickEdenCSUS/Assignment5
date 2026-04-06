@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Fancify Shamcify</title>
+
+		<!-- link to your script file here -->
+        <script src="fancifymytext.js"></script>
+		
+	</head>
+
+	<body>
+		<h1>Fancify my Text</h1>
+		
+
+		<!-- Your UI controls go here -->
+
+        <!-- field for users to enter large amounts of text -->
+        <fieldset id="fieldset1">
+            
+            <label for="fieldset1">Text</label>
+                
+            <textarea
+                rows="4"
+                cols="30"
+                id = "textarea"
+            >
+            </textarea>
+
+        </fieldset>
+
+        <!-- second bordered field set box -->
+         <fieldset id="fieldset2">
+            
+            <label for="fieldset1">Fancify</label>
+
+            
+            <!-- Bigger! button -->
+            <button 
+            id="Bigger!" 
+            type="button"
+            onclick="BiggerFont()"
+            >Bigger!</button>
+
+            <label for="Bigger!">Bigger!</label>
+            
+
+            <!-- radio buttons -->
+            <form>
+
+                <input name="radioButton" id="fancyShmancy" type="radio" value="fancy" onchange="FancyShmancy()">
+                <label for="fancyShmancy">fancyShmancy</label>
+
+                <input name="radioButton" id="boringBetty" type="radio" value="boring" onchange="BoringBetty()">
+                <label for="boringBetty">boringBetty</label>
+
+            </form>
+
+            
+        </fieldset>
+
+
+        <fieldset id="fieldset3">
+
+            <label for="fieldset3">moo</label>
+
+
+            <!-- Moo button -->
+            <button 
+            id="Moo" 
+            type="button"
+            onclick="Moo()"
+            >Moo</button>
+
+            <label for="Moo">Moo</label>
+
+
+        </fieldset>
+
+
+	</body>
+
+
+</html>
